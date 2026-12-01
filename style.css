@@ -1,0 +1,121 @@
+@charset 'utf-8';
+    
+* { 
+  box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  background: white;
+}
+
+/* Moldura do "celular" */
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Só uma tela aparece por vez */
+.tela { display: none; }
+.tela.ativa { display: block; }
+
+/* Cabeçalho azul */
+.cabecalho {
+  background: #4f6fff;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: black;
+}
+
+/* Botões do cabeçalho (+ e <) */
+.btn-icone {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #222;
+  width: 48px;
+  font-size: 2.6rem;
+  line-height: 1;
+  padding: 0;
+}
+
+/* Espaço invisível para o título ficar centralizado na tela 1 */
+.espaco { width: 48px; }
+
+/* Lista de tarefas */
+.conteudo { padding: 16px; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #d9d9d9;
+  border-radius: 24px;
+  padding: 22px 24px 22px 40px;
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+li.feita span {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.btn-remover {
+  background: transparent;
+  border: none;
+  color: #ff2d2d;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* Tela 2: caixa de texto */
+textarea {
+  width: 100%;
+  height: 190px;
+  background: #d9d9d9;
+  border: none;
+  border-radius: 24px;
+  padding: 70px 20px 0;
+  font-family: inherit;
+  font-size: 1.8rem;
+  text-align: center;
+  resize: none;
+  outline: none;
+}
+
+textarea::placeholder { color: black; }
+
+/* Botão Adicionar (pílula azul à direita) */
+.linha-botao {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+#btn-adicionar {
+  background: #4a55f5;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+  border: 1px solid black;
+  border-radius: 999px;
+  padding: 10px 40px;
+  cursor: pointer;
+}

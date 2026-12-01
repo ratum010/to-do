@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-do List</title>
+</head>
+<body>
+    <div class="app">
+        <section id="tela-lista" class="tela ativa">
+            <header class="cabecalho">
+                <span class="espaco"></span>
+                <h1>Minha Lista de Tarefas</h1>
+                <button id="btn-abrir" class="btn-icone" aria-label="adicionar nova tarefa">+</button>
+            </header>
+            <div class="conteudo">
+                <ul id="lista"></ul>
+            </div>
+        </section>
+
+        <section id="tela-nova" class="tela">
+            <header class="cabecalho">
+                <button id="btn-voltar" class="btn-icone" aria-label="voltar">&lt;</button>
+                <h1>Adicionando tarefa</h1>
+                <span class="espaco"></span>
+            </header>
+            <div id="conteudo">
+                <textarea id="entrada" placeholder="Escreva Aqui"></textarea>
+                <div class="linha-botao">
+                    <button id="btn-adicionar">Adicionar</button>
+                </div>
+            </div>
+        </section>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
